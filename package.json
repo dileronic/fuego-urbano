@@ -1,0 +1,30 @@
+{
+  "name": "fuego-urbano",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visor táctico de simulación de incendios para la Comunidad de Madrid",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,web -c red,yellow \"node --watch server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test \"server/test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@mapbox/vector-tile": "^3.0.0",
+    "d3-contour": "^4.0.3",
+    "express": "^5.3.0",
+    "maplibre-gl": "^6.20.0",
+    "pbf": "^5.2.1",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "vite": "^8.4.1"
+  }
+}
